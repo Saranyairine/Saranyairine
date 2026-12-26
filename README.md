@@ -1,8 +1,11 @@
-- 👋 Hi, I’m @IrineSaranya
-- 👀 I’m interested in learning programming codes
+### 👋 Hi, I'm Irine Saranya!
 
+💻 Frontend Developer passionate about building user-friendly web applications.
 
-<!---
-Saranyairine/Saranyairine is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🌱 Currently learning Node.js, Backend Development and AI/ML.
+- ⚛️ Working with React.js, JavaScript, HTML, CSS and Bootstrap.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 🚀 Interested in learning new technologies and building practical projects.
+- 🎨 I enjoy coding, crafting and creative design.
+
+**Let's connect and grow together!** ✨
